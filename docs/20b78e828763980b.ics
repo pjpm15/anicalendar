@@ -7,13 +7,4 @@ X-WR-CALNAME:AniList Schedule - piejerino
 X-WR-TIMEZONE:UTC
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
-BEGIN:VEVENT
-UID:anilist-195516-ep12@anilist-calendar
-DTSTAMP:20261218T120009Z
-DTSTART:20261218T140000Z
-DURATION:PT30M
-SUMMARY:The Apothecary Diaries Season 3 - Episode 12
-DESCRIPTION:The Apothecary Diaries Season 3\, episode 12\nhttps://anilist.co/anime/195516
-URL:https://anilist.co/anime/195516
-END:VEVENT
 END:VCALENDAR
